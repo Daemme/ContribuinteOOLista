@@ -1,0 +1,14 @@
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\bin\Debug\net8.0\ContribuinteOOLista.exe
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\bin\Debug\net8.0\ContribuinteOOLista.deps.json
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\bin\Debug\net8.0\ContribuinteOOLista.runtimeconfig.json
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\bin\Debug\net8.0\ContribuinteOOLista.dll
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\bin\Debug\net8.0\ContribuinteOOLista.pdb
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ContribuinteOOLista.GeneratedMSBuildEditorConfig.editorconfig
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ContribuinteOOLista.AssemblyInfoInputs.cache
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ContribuinteOOLista.AssemblyInfo.cs
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ContribuinteOOLista.csproj.CoreCompileInputs.cache
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ContribuinteOOLista.dll
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\refint\ContribuinteOOLista.dll
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ContribuinteOOLista.pdb
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ContribuinteOOLista.genruntimeconfig.cache
+C:\projetos\ContribuinteOOLista\ContribuinteOOLista\obj\Debug\net8.0\ref\ContribuinteOOLista.dll
